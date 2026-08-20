@@ -110,4 +110,4 @@ The analysis provides a comprehensive view of product category performance by co
 
 - 🐍 [Product Category Performance Analysis](./Olist%20Product%20Category_Performance.ipynb) — Python-based product category analysis.
 - 📊 [Performance Category Dashboard](./Olist%20Performance%20Category%20Dashboard.ipynb) — Python visualizations and dashboard analysis.
-- 📑 [PowerPoint Presentation](./Olist%20Product-Category-Performance-Analysis.pptx) — Summary of findings, insights, and recommendations.
+- 📑 [Download PowerPoint Presentation](./Olist%20Product-Category-Performance-Analysis.pptx) — Project findings, visualizations, insights, and recommendations.
