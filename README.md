@@ -1,5 +1,18 @@
 # Olist Product Category Performance Analysis
 
+# Olist Product Category Performance Analysis
+
+## 🔗 Project Access
+
+📓 **[View Analysis Notebook](./Olist%20Product%20Category_Performance.ipynb)**  
+Explore the Python-based analysis of product category performance, revenue, pricing, sales trends, and purchasing patterns.
+
+📊 **[View Dashboard & Visualizations](./Olist%20Performance%20Category%20Dashboard.ipynb)**  
+Explore the visual analysis and dashboard developed from the Olist dataset.
+
+📑 **[View PowerPoint Presentation](./Olist%20Product-Category-Performance-Analysis.pptx)**  
+Review the complete project presentation, including findings, business insights, and recommendations.
+
 ## 📌 Project Overview
 
 This project analyzes product category performance using the Brazilian Olist e-commerce dataset to uncover sales trends, pricing patterns, revenue performance, customer purchasing behavior, and opportunities for inventory optimization.
